@@ -1,6 +1,6 @@
-﻿## 3.1. 시험 환경 및 과정  
+﻿### 3.3.1 시험 환경 및 과정 <span id="mastering-v1-operation"></span>  
 
-#### 3.1.1 시험 환경
+#### 3.3.1.1 시험 환경 <span id="mastering-v1-environment"></span>
 
 {% hint style="warning" %}
 **마스터링 수행 전, `대상 축에 대해` 육안 상으로 `V홈`을 맞추고 `엔코더 오프셋 초기화`를 진행합니다.  
@@ -11,12 +11,12 @@
 - 엔코더 오프셋 수치를 확인하거나 보정하는 경우 `엔지니어 모드(R: 314)`가 필요합니다. 
 
 
-#### 3.1.2 시험 과정 - 요약
+#### 3.3.1.2 시험 과정 - 요약 <span id="mastering-v1-procedure-summary"></span>
 1. `엔지니어 모드(R버튼 + 314)` 진입
 2. 엔코더 옵셋 보정 - 육안 상  
 3. 엔코더 옵셋 보정 - 플러그인 기반  
     (1) `마스터링 플러그인` 진입  
-    (2) [대기 화면](../../02_about_kit/3-com_initialization/README.md)에서 `마스터링 대상 축 번호` 입력 > `확인`  
+    (2) [대기 화면](../../v1/settings.md?cont_model=${cont_model}#mastering-v1-plugin-settings)에서 `마스터링 대상 축 번호` 입력 > `확인`  
     (3) `마스터링 플러그인` 재진입  
     (4) 모터 온 > `1.엔코더 오프셋 이동` 버튼 클릭  
     (5) 센서 장착    
@@ -32,7 +32,7 @@
     - `보정된 엔코더` 값이 `엔코더 오프셋(이후)` 값과 동일한지 확인  
     - `현재 엔코더` 값이 `0x400000` 인지 확인  
 
-#### 3.1.3 시험 과정 - 상세  
+#### 3.3.1.3 시험 과정 - 상세 <span id="mastering-v1-procedure-details"></span>  
 1. `엔지니어 모드(R버튼 + 314)` 진입  
 
 
@@ -60,7 +60,7 @@
         <div>
         <img src="../../_assets/00_mastering_Vdent_render.png" style="height: 200px; ">
         <img src="../../_assets/01_mastering_real_picture.png" style="height: 200px; ">
-        <br>Fig 3.1-1. 마스터링 키트 장착 예시 (좌측: 렌더 이미지, 우측: 실제 체결 이미지)</br>
+        <br>Fig 3.3.1-1. 마스터링 키트 장착 예시 (좌측: 렌더 이미지, 우측: 실제 체결 이미지)</br>
         </div>
 
     (7) `2. 마스터링 시작` 버튼을 클릭합니다.  
@@ -81,7 +81,7 @@
     - 축 별 현재 엔코더 값이 `0x400000` 값인지 확인.  
 
 
-#### 3.1.4 시험 과정 - 상태 표시 줄 로그
+#### 3.3.1.4 시험 과정 - 상태 표시 줄 로그 <span id="mastering-v1-status-log"></span>
   
 <div style="width:fit-content;">
 
@@ -99,20 +99,20 @@
 </div>
 
 
-#### 3.1.5 시험 결과 - 이미지
+#### 3.3.1.5 시험 결과 - 이미지 <span id="mastering-v1-results"></span>
 
 <div style="width: 700px; margin: 0; text-align: left;">
   <div style="margin-bottom: 40px;">
     <img src="../../_assets/13_standby_kor.png" style="width: 500px; height: auto; display: block; margin: 0;" alt="Standby Screen">
     <div style="margin-top: 10px; font-size: 0.9em; line-height: 1.4;">
-      <strong>Fig 3.1-2. a.</strong> 대기 화면
+      <strong>Fig 3.3.1-2. a.</strong> 대기 화면
     </div>
   </div>
 
   <div style="margin-bottom: 20px;">
     <img src="../../_assets/14_mastering_end_kor.PNG" style="width: 500px; height: auto; display: block; margin: 0;" alt="Mastering End Screen">
     <div style="margin-top: 10px; font-size: 0.9em; line-height: 1.4;">
-      <strong>Fig 3.1-2. b.</strong> 마스터링 종료 화면
+      <strong>Fig 3.3.1-2. b.</strong> 마스터링 종료 화면
     </div>
   </div>
 </div>
@@ -123,7 +123,7 @@
 - `오른쪽` 칸 : `마스터링 이후`의 엔코더 오프셋 수치(보정된 엔코더 값)  
 
 
-#### 3.1.6 참고
+#### 3.3.1.6 참고 <span id="mastering-v1-notes"></span>
 - 마스터링 결과값을 각도가 아닌 엔코더(bit) 단위로 표시하는 이유
   - 미세 변화 식별: 각도 단위는 0.01° 이하의 미세한 변화를 표시하지 못합니다.
   - 정밀도 확보: 마스터링은 -1.5° ~ +1.5° 사이의 초정밀 구간에서 수행되므로, 이를 정확히 표현하기 위해 더 세밀한 bit 단위를 사용합니다.

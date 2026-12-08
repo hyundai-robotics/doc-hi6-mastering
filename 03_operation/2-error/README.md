@@ -1,6 +1,6 @@
-﻿## 3.2. 동작 에러 코드
+﻿### 3.3.2 동작 에러 코드 <span id="mastering-v1-errors"></span>
 
-#### 3.2.1 에러 화면 예시
+#### 3.3.2.1 에러 화면 예시 <span id="mastering-v1-error-example"></span>
 - 마스터링 수행 도중 에러 발생 시, `마스터링 진행 상태`에서 에러코드가 출력됩니다.
 - ex) `ERROR_TCP_CONNECT`에러, `ERROR_MOTOR_ON_CHK`에러
     <div style="width: 700px; margin: 0; text-align: left;">
@@ -18,7 +18,7 @@
       </div>
     </div>
 
-#### 3.2.2 에러 관련
+#### 3.3.2.2 에러 관련 <span id="mastering-v1-error-details"></span>
 - 마스터링 완료 후 엔코더 값이 `이후`칸에 표시 않으면 `확인`버튼을 눌러 재진입바랍니다.  
 - 지속적으로 `ERROR_TCP_CONNECT` 가 뜨는 경우, 이더넷이 연결을 재확인바랍니다.  
     <div style="width:fit-content;">
@@ -28,7 +28,7 @@
     |192.168.1.150|192.168.3.150|192.168.1.71|실제 제어기는 3대역대, 키트는 1대역대 이므로 통신 불가|  
     - 실제 현장에서 발생했던 케이스입니다.  
     - 해당 경우, 제어기 조립을 다시 하거나, TP 의 네트워크 설정을 재설정 하거나, 마스터링 키트 IP 세팅을 3대역 폭으로 맞추면 해결할 수 있습니다.  
-    - 키트 ip 세팅은 [2.2.2 접촉식 센서 통신 설정](../../02_about_kit/2-kit_initialization/README.md)를 참조해서 진행할 수 있습니다.  
+    - 키트 ip 세팅은 [2.2.2 접촉식 센서 통신 설정](../../02_about_kit/2-kit_initialization/README.md?cont_model=${cont_model}#mastering-v1-sensor-network)를 참조해서 진행할 수 있습니다.  
 
     </div>
 

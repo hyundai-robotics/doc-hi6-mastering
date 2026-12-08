@@ -1,47 +1,22 @@
-﻿## 2.3 제어기 설정
-마스터링 APP 설치가 정상적으로 완료되면, ${cont_model} 로봇 제어기의 설정창을 통하여 마스터링 기능을 수행할 수 있습니다.  
-동작을 수행하기 전에 마스터링 설정값들이 반영 되어 있어야하고, 실행 버튼들을 통하여 마스터링의 동작을 수행하게 됩니다.  
-동작의 조건과 내용에 대한 이해가 있어야 마스터링을 올바르게 수행할 수 있습니다.  
+﻿<h2 id="mastering-v1-controller-setup">2.3 제어기 설정</h2>
 
+마스터링 플러그인을 설치한 뒤 TP의 응용 파라미터 메뉴에서 실행합니다.
 
-#### 2.3.1 마스터링 플러그인 설치
-- 해당 기능은 ${cont_model} SDK를 통해 개발되었으며, 마스터링 App을 ${cont_model} 제어기에 별도로 설치를 해야 사용할 수 있습니다.
-- `설치 위치` : /ata0:2/lib/${cont_model}/apps/mastering
-- `설치 방법`
-    1) HD현대로보틱스 로봇SW개발팀에 문의하여 마스터링 플러그인을 다운받을 수 있습니다.  
-    2) Ethernet 연결 후 FTP 통신 방식을 통해 설치합니다.  
-    3) USB 에 mastering app 을 저장하여 TP 의 `5: 파일관리` 에서 복사 붙여넣기 진행합니다.  
-- `설치 주의 사항`
-    - 설치 후 제어기를 재부팅해야 마스터링 APP을 실행 시킬 수 있습니다.  
-    - 재부팅 이후 응용프로그램에서 마스터링 APP이 보이지 않을 시, TP 만 재부팅 하십시오.  
+#### 2.3.1 마스터링 플러그인 설치 <span id="mastering-v1-plugin-install"></span>
 
+제어기 모델에 맞는 앱 인스톨러 설명서([Hi6](https://hrbook-hrc.web.app/#/view/doc-hrc-installer/ko/README?cont_model=Hi6) / [Hi7](https://hrbook-hrc.web.app/#/view/doc-hrc-installer/ko/README?cont_model=Hi7))를 참조하십시오. 아래는 Hi6 기준입니다.
 
-#### 2.3.2 마스터링 기능 설정
-- `설정 위치`  
-    TP : `홈` > `시스템` > `4: 응용 파라미터` > `마스터링`
+**설치 USB 준비**
 
-- `대기 화면` 
-    
-<img src="../../_assets/10_mastering_app.PNG" style="height:300px">
+1. `hrc_installer.zip`을 USB 최상위 경로에 압축 해제합니다.
+2. `mastering` 폴더를 USB의 `hi6/apps/Install_Apps/`에 복사합니다. `hrc_installer.cfg`와 같은 위치에 둡니다.
+3. `hrc_installer.cfg`에 `rcopy $(AppDir)/mastering $(RemoteAppsDir)`를 추가합니다.
 
-Fig 2.3-1. 마스터링 App 화면
+**TP에서 설치**
 
-- 응용프로그램에서 마스터링 APP이 보이지 않을 시, TP 만 재부팅 하십시오.
+1. USB를 TP에 연결합니다.
+2. `홈` > `서비스` > `10: 앱(App)`으로 들어가 `위치`에서 `USB`를 선택합니다.
+3. `Install_Apps`를 선택하고 `F4: 가동`을 누른 뒤, 인스톨러 화면에서 `START`를 누릅니다.
+4. 설치 로그에서 `PASS`와 `NG=0`을 확인한 뒤 `Exit`로 종료하고 제어기를 재부팅합니다.
 
-<img src="../../_assets/11_standbymode.PNG" style="height: 300px">
-
-Fig 2.3-2. 마스터링 대기 화면
-
-
-* `IP 주소` : 마스터링 키트의 IP 주소를 입력합니다.
-* `포트 번호` : 마스터링 키트의 포트 번호를 입력합니다.
-* `축 번호` : 마스터링을 수행할 대상 축을 설정합니다.
-* `마스터링 진행 상태` : 마스터링 수행 시 상태를 표시합니다.
-* `엔코더 오프셋(이전 / 이후)` : 마스터링 수행 전 후의 현재 축의 엔코더 오프셋 값(`bit`)을 보여줍니다.
-
-
-- 마스터링 IP 및 포트 번호 설정 저장 방법
-    1) Fig 2-6. 처럼 마스터링 키트의 ip, port, 축 번호를 입력합니다.  
-    ([2.2 센서 초기 설정 및 연결](../2-kit_initialization/README.md)에서 설정한 ip 및 port 를 입력합니다.)
-
-    2) `shift` + `확인` 클릭을 통해 설정 값을 제어기에 저장 및 업데이트 합니다.
+설치 후 화면 설정은 사용 중인 버전의 절을 참조하십시오: [3.1 마스터링 기능 설정(V1)](../../v1/settings.md?cont_model=${cont_model}#mastering-v1-plugin-settings) / [4.1 마스터링 기능 설정(V2)](../../v2/02_about_kit/3-com_initialization/README.md?cont_model=${cont_model}#mastering-v2-plugin-settings).

@@ -1,6 +1,6 @@
-﻿## 2.2 센서 초기 설정 및 연결
+﻿<h2 id="mastering-v1-sensor-setup">2.2 센서 초기 설정 및 연결</h2>
 
-#### 2.2.1 접촉식 센서 초기화
+#### 2.2.1 접촉식 센서 초기화 <span id="mastering-v1-sensor-initialize"></span>
 - **초기화는 <u>체결 전 하나의 축에 대해서 한번만</u> 진행하면 됩니다.** 
 - 주의 
     - 체결 후, 센서의 측정값이 Fig 2.2-1.a 처럼 `음수`가 나오면 마스터링 진행이 불가합니다.
@@ -33,12 +33,12 @@
 </div>
 
 
-#### 2.2.2 접촉식 센서 통신 설정
+#### 2.2.2 접촉식 센서 통신 설정 <span id="mastering-v1-sensor-network"></span>
 - 마스터링 컨트롤러의 설정 프로그램은 소프트웨어 패키지에 포함되어 있습니다. 별도의 PC에 해당 프로그램을 설치합니다.
 - **<u>보안 프로그램이 적용된 사내 노트북이나 데스크탑은 IP Search 가 되지 않습니다</u>**
 - 별도의 PC와 마스터링 컨트롤러를 연결한 뒤 해당 프로그램을 통해 통신 IP주소와 포트 번호를 설정할 수 있습니다.
 - 해당 프로그램은 회원가입 후 사용하실 수 있습니다.
-- 통신 설정 후 [Fig 2-1의 통신 모듈](../../02_about_kit/1-kit_description/README.md)과 같이 마스터링 통신 모듈과 ${cont_model} 제어기를 이더넷 케이블로 연결합니다.
+- 통신 설정 후 [Fig 2.1-1의 통신 모듈](../1-kit_description/README.md?cont_model=${cont_model}#mastering-v1-kit-module)과 같이 마스터링 통신 모듈과 ${cont_model} 제어기를 이더넷 케이블로 연결합니다.
 
 <img src="../../_assets/08_ip_configuration.PNG" style="height: 400px;">
 
