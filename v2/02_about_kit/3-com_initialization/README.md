@@ -3,7 +3,7 @@
 After you install the plug-in, open `Home` > `System` > `4: Application parameter` > `Mastering` on the TP. The Mastering menu number depends on which applications are installed.
 
 <figure>
-  <img src="../../../_assets/v2/menu.png" alt="Mastering in the Application Parameters menu">
+  <img src="../../../_assets/v2/menu-en.png" alt="Mastering in the Application Parameters menu">
   <figcaption>Fig 4.1-1. Mastering in the Application Parameters menu</figcaption>
 </figure>
 
