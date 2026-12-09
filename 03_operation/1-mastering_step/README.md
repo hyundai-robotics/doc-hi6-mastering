@@ -1,6 +1,6 @@
-﻿## 3.1. Environment & process
+﻿### 3.3.1 Operating conditions and procedure <span id="mastering-v1-operation"></span>
 
-#### 3.1.1 Environment
+#### 3.3.1.1 Environment <span id="mastering-v1-environment"></span>
 {% hint style="warning" %}
 **Before starting mastering, `the tip of the mastering sensor` must be nearby `V-groove`.  
 Violation of this may result in `damage to the sensor tip` or return an `ERROR_VAL_THRESHOLD` error.**
@@ -10,14 +10,14 @@ Violation of this may result in `damage to the sensor tip` or return an `ERROR_V
 
 <br>
 
-#### 3.1.2 Operation process - summary
+#### 3.3.1.2 Procedure summary <span id="mastering-v1-procedure-summary"></span>
 1. Enter `engineer mode`    
 2. Encoder offset correction - by direct teaching  
 3. Encoder offset correction - by using plugin  
     (1) Enter the mastering plugin.  
-    (2) In [standby mode](../../02_about_kit/3-com_initialization/README.md), enter the joint number > `Shift + OK` > `OK`  
+    (2) In [standby mode](../../v1/settings.md?cont_model=${cont_model}#mastering-v1-plugin-settings), enter the joint number > `OK`<br>
     (3) Re-entry into the mastering plug-in.   
-    (4) Click `1.Go to the enc offset` button.  
+    (4) Turn the motors on and click the `1.Go to the enc offset` button.<br>
     (5) Mount the sensor on the joint.    
     (6) Make sure the end of the sensor is near the `V-groove`.  
     (7) Click the `2.Start mastering` button.  
@@ -29,7 +29,7 @@ Violation of this may result in `damage to the sensor tip` or return an `ERROR_V
     
 <br>
 
-#### 3.1.3 Operation process - Details
+#### 3.3.1.3 Detailed procedure <span id="mastering-v1-procedure-details"></span>
 1. Encoder offset correction - by direct teaching  
     1-a) Jog robot to align V-groove/scale bar (via TP, Teaching Pendant).  
     1-b) Reset encoder offsets for individual or all joints at the aligned position.  
@@ -61,13 +61,13 @@ Violation of this may result in `damage to the sensor tip` or return an `ERROR_V
             </tr>
             <tr>
               <td colspan="2" style="border: none; padding-top: 8px; font-size: 0.9em; white-space: nowrap;">
-                Fig 3.1.1. Mastering sensor installation image (left: render image, right: real image)
+                Fig 3.3.1-1. Mastering sensor installation image (left: render image, right: real image)
               </td>
             </tr>
           </table>
         </div>
     (6) Make sure the sensor tip is near the V groove.  
-        &rightarrow; If it is not located in the V groove, remove the sensor and repeat step 2 above.  
+        &rightarrow; If it is not located in the V groove, remove the sensor and repeat the visual alignment and offset initialization in step 1.<br>
     (7) 2. Click the `2. Start Mastering`.    
     (8) When mastering is complete, click `OK`.  
     (9) Remove the sensor.  
@@ -84,7 +84,7 @@ Violation of this may result in `damage to the sensor tip` or return an `ERROR_V
 
 <br>
 
-#### 3.1.4 Test Process - Status Bar Log
+#### 3.3.1.4 Status bar log <span id="mastering-v1-status-log"></span>
 
 <div style="width:fit-content;">
 
@@ -103,7 +103,7 @@ Violation of this may result in `damage to the sensor tip` or return an `ERROR_V
 
 <br>
 
-#### 3.1.5 Results - image
+#### 3.3.1.5 Results <span id="mastering-v1-results"></span>
 
 - The encoder offset value is displayed on the `Encoder Offset(Before/After)` by the unit of `bit(hexa)`.
   - `Left block` : `Pre`-encoder offset value `before mastering`.  
@@ -117,7 +117,7 @@ Violation of this may result in `damage to the sensor tip` or return an `ERROR_V
         </tr>
         <tr>
           <td style="border: none; padding: 8px 0 20px 0; font-size: 0.9em;">
-            Fig 3.1.2. a. Standby mode image
+            Fig 3.3.1-2. a. Standby mode image
           </td>
         </tr>
         <tr>
@@ -127,13 +127,13 @@ Violation of this may result in `damage to the sensor tip` or return an `ERROR_V
         </tr>
         <tr>
           <td style="border: none; padding: 8px 0 10px 0; font-size: 0.9em;">
-            Fig 3.1.2. b. Mastering complete image
+            Fig 3.3.1-2. b. Mastering complete image
           </td>
         </tr>
       </table>
     </div>
 
-#### 3.1.6 Reference
+#### 3.3.1.6 Reference <span id="mastering-v1-notes"></span>
 - The reason of using `bit` for display encoder offset values.
   - It is intuitive to display angle differences when comparing mastery results, however changes of smaller than 0.01 cannot be assessed.
   - The current mastering process shifts the origin by between -1.5 and 1.5 degrees.

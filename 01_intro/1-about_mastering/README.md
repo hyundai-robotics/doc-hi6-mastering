@@ -1,4 +1,4 @@
-﻿## 1.1 About Robot Mastering
+﻿<h2 id="mastering-v1-about">1.1 About Robot Mastering</h2>
 
 <div style="width: 630px; line-height: 1.5; word-break: keep-all;">
   <ul style="margin: 0; padding-left: 20px;">
@@ -26,6 +26,6 @@
   <img src="../../_assets/12_mastering_concept_eng.PNG" style="width: 630px; margin-left: 25px;" alt="Mastering Concept">
   
   <figcaption style="font-size: 0.9em; margin-left: 0px; white-space: nowrap;">
-    Fig 1.1. a. Starting point(axis distortion status), b. V-groove detection during mastering
+    Fig 1-1. a. Starting point(axis distortion status), b. V-groove detection during mastering
   </figcaption>
 </figure>

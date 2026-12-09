@@ -1,35 +1,18 @@
-﻿## 1.2 Contact sensor-based robot mastering 
-This user manual contains information on the `contact sensor-based` robot mastering function.  
-More accurate corrections are possible by using this sensor.    
+﻿<h2 id="mastering-v1-contact">1.2 Contact sensor-based robot mastering</h2>
 
-#### 1.2.1. Mastering equipment
-- **Robot** - where Mastering device will be connected
-- **${cont_model} robot controller** - where Mastering-App will be installed
-- **Mastering kit** - Power + Sensor + Communication module
+The mastering kit uses a digital contact sensor to locate the mechanical zero of each axis more precisely.
 
-#### 1.2.2. Operating mode
-- The operation mode of the robot must be set to `manual mode`.
-- The procedure can only be carried out with the `motor on status` and the `enable switch` turned on.
+#### 1.2.1 System requirements <span id="mastering-v1-system-environment"></span>
 
-#### 1.2.3. Operating concept
-- The digital contact sensor scans the `V-groove` of the mastering block mounted to each axis of the robot to locate a more precise origin. ([Fig 1-1](../1-about_mastering/README.md))  
-- After scanning the `V-groove`, a new encoder offset will be set relative to the detected vector of `V-groove`.  
-- Then calculate the `Corrected encoder` value.  
+- **Robot** equipped with mastering blocks
+- **${cont_model} robot controller** with the mastering plug-in installed
+- **Mastering kit** with a contact sensor, communication module, and power adapter
 
-#### 1.2.4. Overall Process  
-1. Enter `engineer mode`    
-2. Encoder offset correction - by direct teaching  
-3. Encoder offset correction - by using plugin  
-    (1) Enter the mastering plugin.  
-    (2) In [standby mode](../../02_about_kit/3-com_initialization/README.md), enter the joint number > `Shift + OK` > `OK`  
-    (3) Re-entry into the mastering plug-in.   
-    (4) Click `1.Go to the enc offset` button.  
-    (5) Mount the sensor on the joint.    
-    (6) Make sure the end of the sensor is near the `V-groove`.  
-    (7) Click the `2.Start mastering` button.  
-    (8) Click `OK` when finished.  
-    (9) Please remove the sensor.  
-    (10) For additional axes, repeat from step (1).
-4. After mastering of all axes is completed, move to the updated encoder origin.
-5. Check whether encoder offset is corrected after mastering.  
+#### 1.2.2 Operating conditions <span id="mastering-v1-conditions"></span>
 
+- Set the robot to `Manual mode` and turn the motors on.
+- Hold the enabling switch until the operation ends.
+
+#### 1.2.3 How it works <span id="mastering-v1-summary"></span>
+
+The contact sensor locates the center of the V-groove on each axis's mastering block. The plug-in updates the encoder offset to set that point as mechanical zero. See [Fig 1-1](../1-about_mastering/README.md?cont_model=${cont_model}#mastering-v1-about).

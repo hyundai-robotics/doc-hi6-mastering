@@ -1,18 +1,14 @@
-﻿# 2. System configuration
+<h1 id="mastering-kit-setup">2. Mastering kit setup</h1>
 
-- [2.1 Mastering Kit](../02_about_kit/1-kit_description/README.md)
-  - 2.1.1 Contact sensor components
-  - 2.1.2 Contact sensor connections
-  - 2.1.3 Specifications
+This chapter lists the components of the contact-based mastering kit and explains how to set up the sensor and install the mastering plug-in.
 
-<br>
+- [2.1 Kit components](1-kit_description/README.md?cont_model=${cont_model}#mastering-v1-kit-components)
+  - [2.1.1 Contact sensor components](1-kit_description/README.md?cont_model=${cont_model}#mastering-v1-kit-items)
+  - [2.1.2 Contact sensor connections and specifications](1-kit_description/README.md?cont_model=${cont_model}#mastering-v1-kit-specs)
 
-- [2.2 Initial setup and Connection](../02_about_kit/2-kit_initialization/README.md)
-  - 2.2.1 Contact sensor initialization
-  - 2.2.2 Communication settings for contact sensor
-  
-<br>
+- [2.2 Sensor setup and connection](2-kit_initialization/README.md?cont_model=${cont_model}#mastering-v1-sensor-setup)
+  - [2.2.1 Contact sensor initialization](2-kit_initialization/README.md?cont_model=${cont_model}#mastering-v1-sensor-initialize)
+  - [2.2.2 Contact sensor communication settings](2-kit_initialization/README.md?cont_model=${cont_model}#mastering-v1-sensor-network)
 
-- [2.3 Mastering app configuration](../02_about_kit/3-com_initialization/README.md)
-  - 2.3.1 Install Mastering app
-  - 2.3.2 App setting configuration
+- [2.3 Controller setup](3-com_initialization/README.md?cont_model=${cont_model}#mastering-v1-controller-setup)
+  - [2.3.1 Installing the mastering plug-in](3-com_initialization/README.md?cont_model=${cont_model}#mastering-v1-plugin-install)

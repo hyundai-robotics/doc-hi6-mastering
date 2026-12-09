@@ -1,6 +1,6 @@
-﻿## 3.2. Error Code for Mastering
+﻿### 3.3.2 Error codes <span id="mastering-v1-errors"></span>
 
-#### 3.2.1 Error Image
+#### 3.3.2.1 Example error screens <span id="mastering-v1-error-example"></span>
 - If an error occurs during mastering operation, an error code is output in 'Mastering Progress Status'.
 - ex) `ERROR_TCP_CONNECT`, `ERROR_MOTOR_ON_CHK`
     <div style="width: 630px;">
@@ -12,7 +12,7 @@
         </tr>
         <tr>
           <td style="border: none; padding: 8px 0 25px 0; font-size: 0.9em; line-height: 1.4;">
-            Fig 3.2.1. a. Error: Motor must be ON for mastering.
+            Fig 3.3.2-1. a. Error: Motor must be ON for mastering.
           </td>
         </tr>
         <tr>
@@ -22,7 +22,7 @@
         </tr>
         <tr>
           <td style="border: none; padding: 8px 0 10px 0; font-size: 0.9em; line-height: 1.4;">
-            Fig 3.2.1. b. Error: TCP connection failed with the sensor.
+            Fig 3.3.2-1. b. Error: TCP connection failed with the sensor.
           </td>
         </tr>
       </table>
@@ -30,7 +30,7 @@
 
 <br>
 
-#### 3.2.2 Summary of Errors
+#### 3.3.2.2 Error summary <span id="mastering-v1-error-details"></span>
 This is a list of errors that can occur while performing mastering operations.  
 
 <div style="width: fit-content;">

@@ -1,7 +1,7 @@
-﻿## 2.1 Mastering Kit
+﻿<h2 id="mastering-v1-kit-components">2.1 Kit components</h2>
 
-#### 2.1.1 Contact sensor components
-- **Sensor & Power adapter** 
+#### 2.1.1 Contact sensor components <span id="mastering-v1-kit-items"></span>
+- **Sensor and communication module**
     <table style="margin-left: 0; border: none; border-collapse: collapse; width: 430px; table-layout: fixed;">
       <tr>
         <td style="width: 215px; border: none; vertical-align: bottom; padding: 0;">
@@ -13,15 +13,15 @@
       </tr>
       <tr style="white-space: nowrap; font-size: 0.9em;">
         <td style="border: none; padding-top: 5px;">
-          Fig 2.1.1.&nbsp;&nbsp;a. Contact sensor
+          Fig 2.1-1.&nbsp;&nbsp;a. Contact sensor
         </td>
         <td style="border: none; padding-top: 5px;">
-          b. Communication module
+          <span id="mastering-v1-kit-module"></span>b. Communication module
         </td>
       </tr>
     </table>
 
-- **Cable**   
+- **Power adapter and Ethernet cable**
     <table style="margin-left: 0; border: none; border-collapse: collapse; width: 430px; table-layout: fixed;">
       <tr>
         <td style="width: 215px; border: none; vertical-align: bottom; padding: 0;">
@@ -33,7 +33,7 @@
       </tr>
       <tr style="white-space: nowrap; font-size: 0.9em;">
         <td style="border: none; padding-top: 5px;">
-          Fig 2.1.2.&nbsp;&nbsp;a. power adapter
+          Fig 2.1-2.&nbsp;&nbsp;a. Power adapter
         </td>
         <td style="border: none; padding-top: 5px;">
           b. ethernet cable
@@ -44,10 +44,9 @@
 - **S/W**  
 This package includes a mastering App and a controller setup program.
 
-#### 2.1.2 Contact sensor connections
-- Connect the sensor as shown in the photo on the Fig 2-1 b.
+#### 2.1.2 Contact sensor connections and specifications <span id="mastering-v1-kit-specs"></span>
 
-#### 2.1.3 Specifications
+- Connect the sensor as shown in Fig 2.1-1(b).
 - The mastering kit has the interface specifications below.
     <div style="width: fit-content;">
 

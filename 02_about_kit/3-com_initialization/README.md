@@ -1,68 +1,22 @@
-﻿## 2.3 Mastering app configuration
+<h2 id="mastering-v1-controller-setup">2.3 Controller setup</h2>
 
-Once the mastering APP installation is successfully completed, the mastering function can be performed. 
-Mastering can be performed correctly only when you understand the conditions and contents of the movement.
+Install the mastering plug-in, then open it from the `Application Parameters` menu on the teach pendant (TP).
 
-#### 2.3.1 Install Mastering app
-The mastering function was developed through ${cont_model} SDK and must be installed on the controller.
+#### 2.3.1 Installing the mastering plug-in <span id="mastering-v1-plugin-install"></span>
 
-- `Install location` for hi6 controller  
-    - /ata0:2/lib/hi6/apps/mastering (com version <= V60.32)
-- `Install method`  
-    1) You can download the plugin by contacting the HD Hyundai Robot SW development team.  
-    2) After an ethernet connection, transfer the source code using FTP transmission.  
-    3) After saving the source code to the USB, connect to the TP.  
-    4) Then copy and paste the source code utilizing TP's `5: File Management` function.
-- `Installation precautions`
-    1) To use the mastering APP after installation, the controller must be restarted.  
-    2) Reboot the TP if you still don't see the mastering APP in the application program after doing so.
+See the App Installer manual for your controller model: [Hi6](https://hrbook-hrc.web.app/#/view/doc-hrc-installer/en/README?cont_model=Hi6) or [Hi7](https://hrbook-hrc.web.app/#/view/doc-hrc-installer/en/README?cont_model=Hi7). The steps below use Hi6 as an example.
 
-#### 2.3.2 App setting configuration
-- `App location`  
-TP : `home` > `system` > `4: Application parameter` > `23: Mastering`
+**Prepare the installation USB drive**
 
-<div style="width: 630px;">
-  <p>- <code>Standby mode</code></p>
-  <table style="margin-left: 0; border: none; border-collapse: collapse; width: 530px; table-layout: fixed;">
-    <tr>
-      <td style="border: none; vertical-align: bottom; padding: 0;">
-        <img src="../../_assets/10_mastering_app_eng.PNG" style="width: 100%; height: auto; display: block;" alt="Mastering app">
-      </td>
-    </tr>
-    <tr>
-      <td style="border: none; padding-top: 10px; font-size: 0.9em; font-weight: bold;">
-        Fig 2.3.1. Mastering app image
-      </td>
-    </tr>
-  </table>
+1. Extract `hrc_installer.zip` to the root of the USB drive.
+2. Copy the `mastering` folder to `hi6/apps/Install_Apps/` on the USB drive, alongside `hrc_installer.cfg`.
+3. Add `rcopy $(AppDir)/mastering $(RemoteAppsDir)` to `hrc_installer.cfg`.
 
-  <div style="margin: 8px 0 2px 0;">- If you do not see the APP, just reboot the TP.</div>
+**Install from the TP**
 
-  <table style="margin-left: 0; border: none; border-collapse: collapse; width: 530px; table-layout: fixed;">
-    <tr>
-      <td style="border: none; vertical-align: bottom; padding: 0;">
-        <img src="../../_assets/11_standbymode_eng.PNG" style="width: 100%; height: auto; display: block;" alt="Mastering standby mode">
-      </td>
-    </tr>
-    <tr>
-      <td style="border: none; padding-top: 10px; font-size: 0.9em; font-weight: bold;">
-        Fig 2.3.2. Mastering <code>standby mode</code> image
-      </td>
-    </tr>
-    <tr>
-      <td style="border: none; padding-top: 15px; font-size: 0.9em; line-height: 1.6;">
-        <ul style="margin: 0; padding-left: 20px; list-style-type: disc;">
-          <li><code>IP Address</code> : Enter the ip address of the mastering communicator.</li>
-          <li><code>Port Number</code> : Enter the port number of the mastering communicator.</li>
-          <li><code>Joint Number</code> : Enter the number of target joint.</li>
-          <li><code>Mastering Status</code> : Display the mastering operation status.</li>
-          <li><code>Encoder Offset (Before / After)</code> : Display the encoder offset value (<code>bit</code>) of the current axis before and after mastering.</li>
-        </ul>
-      </td>
-    </tr>
-  </table>
-</div>
+1. Connect the USB drive to the TP.
+2. Open `Home` > `Service` > `10: App` and select `USB` under `Location`.
+3. Select `Install_Apps`, press `F4: Run`, then press `START` on the installer screen.
+4. Check that the installation log shows `PASS` and `NG=0`. Select `Exit` and reboot the controller.
 
-How to save mastering IP and port number settings  
-    1. Enter the preset ip, port. - [2.2.2. Communication settings for contact sensor](../2-kit_initialization/README.md)  
-    2. Save the configuration through the `shift` + `OK` to the ${cont_model} controller.
+After installation, see the settings for your version: [3.1 Mastering plug-in settings (V1)](../../v1/settings.md?cont_model=${cont_model}#mastering-v1-plugin-settings) or [4.1 Mastering plug-in settings (V2)](../../v2/02_about_kit/3-com_initialization/README.md?cont_model=${cont_model}#mastering-v2-plugin-settings).
