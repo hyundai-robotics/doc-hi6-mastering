@@ -1,4 +1,4 @@
-<h2 id="mastering-v2-plugin-settings">4.1 Mastering plug-in settings</h2>
+﻿<h2 id="mastering-v2-plugin-settings">4.1 Mastering plug-in settings</h2>
 
 After you install the plug-in, open `Home` > `System` > `4: Application parameter` > `Mastering` on the TP. The Mastering menu number depends on which applications are installed.
 
@@ -14,7 +14,7 @@ After you install the plug-in, open `Home` > `System` > `4: Application paramete
 
 | Field | Description |
 |:---|:---|
-| IP address / Port | Enter the kit IP address and port configured in [2.2 Sensor setup and connection](../../../02_about_kit/2-kit_initialization/README.md?cont_model=${cont_model}#mastering-v1-sensor-setup). |
+| IP address / Port | Enter the kit IP address and port configured in [2.2 Sensor setup and connection](../../../02_about_kit/2-kit_initialization/README.md?cont_model=${cont_model}). |
 | Sensor value | After connection, shows the last sensor reading and communication timing. |
 | Axis number | Shows which axis is selected for mastering. |
 | Progress | Shows standby, movement, or mastering progress and any relevant messages. |

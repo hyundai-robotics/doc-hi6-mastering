@@ -1,6 +1,6 @@
-<h2 id="mastering-v2-workflow">4.2 Mastering workflow</h2>
+﻿<h2 id="mastering-v2-workflow">4.2 Mastering workflow</h2>
 
-Before you start, follow [1.2.1 System requirements](../../01_intro/2-about_contact_based_mastering/README.md?cont_model=${cont_model}#mastering-v1-system-environment) and [2. Mastering kit setup](../../02_about_kit/README.md?cont_model=${cont_model}#mastering-kit-setup).
+Before you start, follow [1.2.1 System requirements](../../01_intro/2-about_contact_based_mastering/system-requirements.md?cont_model=${cont_model}) and [2. Mastering kit setup](../../02_about_kit/README.md?cont_model=${cont_model}).
 
 {% hint style="warning" %}
 **Perform mastering in manual mode with the motors on. Hold the enabling switch until the operation ends.**

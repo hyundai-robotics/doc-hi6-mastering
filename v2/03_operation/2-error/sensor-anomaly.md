@@ -1,9 +1,9 @@
-#### 4.3.2.3 Sensor anomaly detection and graph inspection <span id="mastering-v2-sensor-anomaly"></span>
+﻿#### 4.3.2.3 Sensor anomaly detection and graph inspection <span id="mastering-v2-sensor-anomaly"></span>
 
 If any sensor reading falls below `3000` during mastering, the plug-in detects an anomaly, stops the operation, and displays a message. The reading can fall below this threshold if the sensor tip moves off the mastering block.
 
 {% hint style="info" %}
-The `3000` threshold assumes that the sensor has been initialized. Complete [2.2.1 Contact sensor initialization](../../../02_about_kit/2-kit_initialization/README.md?cont_model=${cont_model}#mastering-v1-sensor-initialize) before performing mastering.
+The `3000` threshold assumes that the sensor has been initialized. Complete [2.2.1 Contact sensor initialization](../../../02_about_kit/2-kit_initialization/sensor-initialization.md?cont_model=${cont_model}) before performing mastering.
 {% endhint %}
 
 <figure>

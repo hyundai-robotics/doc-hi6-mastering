@@ -1,10 +1,10 @@
-<h2 id="mastering-v1-flow">3.2 Mastering workflow</h2>
+﻿<h2 id="mastering-v1-flow">3.2 Mastering workflow</h2>
 
 1. Enter `Engineer mode` (`R` + `314`).
 2. Align the axis visually for encoder offset correction.
 3. Correct the encoder offset with the plug-in:
    1. Open the mastering plug-in.
-   2. On the [standby screen](settings.md?cont_model=${cont_model}#mastering-v1-plugin-settings), enter the axis number and press `OK`.
+   2. On the [standby screen](standby-screen.md?cont_model=${cont_model}), enter the axis number and press `OK`.
    3. Reopen the mastering plug-in.
    4. Turn the motors on and press `1. Go to the enc offset`.
    5. Mount the sensor.

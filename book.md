@@ -19,11 +19,11 @@ This chapter introduces robot mastering and explains the method that uses a digi
 
 For details on setting up and using the ${cont_model} robot controller, see the [TP630 Operation Manual](https://hrbook-hrc.web.app/#/view/doc-hi6-operation/en-tp630/README?cont_model=${cont_model}).
 
-- [1.1 About Robot Mastering](1-about_mastering/README.md?cont_model=${cont_model}#mastering-v1-about)
-- [1.2 Contact sensor-based robot mastering](2-about_contact_based_mastering/README.md?cont_model=${cont_model}#mastering-v1-contact)
-  - [1.2.1 System requirements](2-about_contact_based_mastering/README.md?cont_model=${cont_model}#mastering-v1-system-environment)
-  - [1.2.2 Operating conditions](2-about_contact_based_mastering/README.md?cont_model=${cont_model}#mastering-v1-conditions)
-  - [1.2.3 How it works](2-about_contact_based_mastering/README.md?cont_model=${cont_model}#mastering-v1-summary)
+- [1.1 About Robot Mastering](1-about_mastering/README.md?cont_model=${cont_model})
+- [1.2 Contact sensor-based robot mastering](2-about_contact_based_mastering/README.md?cont_model=${cont_model})
+  - [1.2.1 System requirements](2-about_contact_based_mastering/system-requirements.md?cont_model=${cont_model})
+  - [1.2.2 Operating conditions](2-about_contact_based_mastering/operating-conditions.md?cont_model=${cont_model})
+  - [1.2.3 How it works](2-about_contact_based_mastering/how-it-works.md?cont_model=${cont_model})
 
 [__SOURCE](01_intro/1-about_mastering/README.md)
 <h2 id="mastering-v1-about">1.1 About Robot Mastering</h2>
@@ -63,41 +63,53 @@ For details on setting up and using the ${cont_model} robot controller, see the 
 
 The mastering kit uses a digital contact sensor to locate the mechanical zero of each axis more precisely.
 
-#### 1.2.1 System requirements <span id="mastering-v1-system-environment"></span>
+- [1.2.1 System requirements](system-requirements.md?cont_model=${cont_model})
+- [1.2.2 Operating conditions](operating-conditions.md?cont_model=${cont_model})
+- [1.2.3 How it works](how-it-works.md?cont_model=${cont_model})
+
+[__SOURCE](01_intro/2-about_contact_based_mastering/system-requirements.md)
+### 1.2.1 System requirements
 
 - **Robot** equipped with mastering blocks
 - **${cont_model} robot controller** with the mastering plug-in installed
 - **Mastering kit** with a contact sensor, communication module, and power adapter
 
-#### 1.2.2 Operating conditions <span id="mastering-v1-conditions"></span>
+[__SOURCE](01_intro/2-about_contact_based_mastering/operating-conditions.md)
+### 1.2.2 Operating conditions
 
 - Set the robot to `Manual mode` and turn the motors on.
 - Hold the enabling switch until the operation ends.
 
-#### 1.2.3 How it works <span id="mastering-v1-summary"></span>
+[__SOURCE](01_intro/2-about_contact_based_mastering/how-it-works.md)
+### 1.2.3 How it works
 
-The contact sensor locates the center of the V-groove on each axis's mastering block. The plug-in updates the encoder offset to set that point as mechanical zero. See [Fig 1-1](../1-about_mastering/README.md?cont_model=${cont_model}#mastering-v1-about).
+The contact sensor locates the center of the V-groove on each axis's mastering block. The plug-in updates the encoder offset to set that point as mechanical zero. See [Fig 1-1](../1-about_mastering/README.md?cont_model=${cont_model}).
 
 [__SOURCE](02_about_kit/README.md)
 <h1 id="mastering-kit-setup">2. Mastering kit setup</h1>
 
 This chapter lists the components of the contact-based mastering kit and explains how to set up the sensor and install the mastering plug-in.
 
-- [2.1 Kit components](1-kit_description/README.md?cont_model=${cont_model}#mastering-v1-kit-components)
-  - [2.1.1 Contact sensor components](1-kit_description/README.md?cont_model=${cont_model}#mastering-v1-kit-items)
-  - [2.1.2 Contact sensor connections and specifications](1-kit_description/README.md?cont_model=${cont_model}#mastering-v1-kit-specs)
+- [2.1 Kit components](1-kit_description/README.md?cont_model=${cont_model})
+  - [2.1.1 Contact sensor components](1-kit_description/components.md?cont_model=${cont_model})
+  - [2.1.2 Contact sensor connections and specifications](1-kit_description/connections-and-specifications.md?cont_model=${cont_model})
 
-- [2.2 Sensor setup and connection](2-kit_initialization/README.md?cont_model=${cont_model}#mastering-v1-sensor-setup)
-  - [2.2.1 Contact sensor initialization](2-kit_initialization/README.md?cont_model=${cont_model}#mastering-v1-sensor-initialize)
-  - [2.2.2 Contact sensor communication settings](2-kit_initialization/README.md?cont_model=${cont_model}#mastering-v1-sensor-network)
+- [2.2 Sensor setup and connection](2-kit_initialization/README.md?cont_model=${cont_model})
+  - [2.2.1 Contact sensor initialization](2-kit_initialization/sensor-initialization.md?cont_model=${cont_model})
+  - [2.2.2 Contact sensor communication settings](2-kit_initialization/communication-settings.md?cont_model=${cont_model})
 
-- [2.3 Controller setup](3-com_initialization/README.md?cont_model=${cont_model}#mastering-v1-controller-setup)
-  - [2.3.1 Installing the mastering plug-in](3-com_initialization/README.md?cont_model=${cont_model}#mastering-v1-plugin-install)
+- [2.3 Controller setup](3-com_initialization/README.md?cont_model=${cont_model})
+  - [2.3.1 Installing the mastering plug-in](3-com_initialization/installation.md?cont_model=${cont_model})
 
 [__SOURCE](02_about_kit/1-kit_description/README.md)
 <h2 id="mastering-v1-kit-components">2.1 Kit components</h2>
 
-#### 2.1.1 Contact sensor components <span id="mastering-v1-kit-items"></span>
+- [2.1.1 Contact sensor components](components.md?cont_model=${cont_model})
+- [2.1.2 Contact sensor connections and specifications](connections-and-specifications.md?cont_model=${cont_model})
+
+[__SOURCE](02_about_kit/1-kit_description/components.md)
+### 2.1.1 Contact sensor components
+
 - **Sensor and communication module**
     <table style="margin-left: 0; border: none; border-collapse: collapse; width: 430px; table-layout: fixed;">
       <tr>
@@ -113,7 +125,7 @@ This chapter lists the components of the contact-based mastering kit and explain
           Fig 2.1-1.&nbsp;&nbsp;a. Contact sensor
         </td>
         <td style="border: none; padding-top: 5px;">
-          <span id="mastering-v1-kit-module"></span>b. Communication module
+          b. Communication module
         </td>
       </tr>
     </table>
@@ -138,12 +150,12 @@ This chapter lists the components of the contact-based mastering kit and explain
       </tr>
     </table>
 
-- **S/W**  
-This package includes a mastering App and a controller setup program.
+- **Software:** The package includes a mastering app and a controller setup program.
 
-#### 2.1.2 Contact sensor connections and specifications <span id="mastering-v1-kit-specs"></span>
+[__SOURCE](02_about_kit/1-kit_description/connections-and-specifications.md)
+### 2.1.2 Contact sensor connections and specifications
 
-- Connect the sensor as shown in Fig 2.1-1(b).
+- Connect the sensor as shown in [Fig 2.1-1(b)](components.md?cont_model=${cont_model}).
 - The mastering kit has the interface specifications below.
     <div style="width: fit-content;">
 
@@ -161,7 +173,11 @@ This package includes a mastering App and a controller setup program.
 [__SOURCE](02_about_kit/2-kit_initialization/README.md)
 <h2 id="mastering-v1-sensor-setup">2.2 Sensor setup and connection</h2>
 
-#### 2.2.1 Contact sensor initialization <span id="mastering-v1-sensor-initialize"></span>
+- [2.2.1 Contact sensor initialization](sensor-initialization.md?cont_model=${cont_model})
+- [2.2.2 Contact sensor communication settings](communication-settings.md?cont_model=${cont_model})
+
+[__SOURCE](02_about_kit/2-kit_initialization/sensor-initialization.md)
+### 2.2.1 Contact sensor initialization
 
 **Initialize the sensor once before mounting it on the first axis.**
 
@@ -197,12 +213,13 @@ This package includes a mastering App and a controller setup program.
   </table>
 </div>
 
-#### 2.2.2 Contact sensor communication settings <span id="mastering-v1-sensor-network"></span>
+[__SOURCE](02_about_kit/2-kit_initialization/communication-settings.md)
+### 2.2.2 Contact sensor communication settings
 
 - Install the setup utility from the mastering software package on a separate, approved PC. Registration is required to use the utility.
 - `IP Search` may not work on PCs subject to company security policies.
 - Connect the PC to the communication module and use the utility to configure the IP address and port.
-- After configuration, use an Ethernet cable to connect the [communication module shown in Fig 2.1-1(b)](../1-kit_description/README.md?cont_model=${cont_model}#mastering-v1-kit-module) to the ${cont_model} controller.
+- After configuration, use an Ethernet cable to connect the [communication module shown in Fig 2.1-1(b)](../1-kit_description/components.md?cont_model=${cont_model}) to the ${cont_model} controller.
 
 <div style="width: 630px;">
   <table style="margin-left: 0; border: none; border-collapse: collapse; width: 630px; table-layout: fixed;">
@@ -234,7 +251,10 @@ This package includes a mastering App and a controller setup program.
 
 Install the mastering plug-in, then open it from the `Application Parameters` menu on the teach pendant (TP).
 
-#### 2.3.1 Installing the mastering plug-in <span id="mastering-v1-plugin-install"></span>
+- [2.3.1 Installing the mastering plug-in](installation.md?cont_model=${cont_model})
+
+[__SOURCE](02_about_kit/3-com_initialization/installation.md)
+### 2.3.1 Installing the mastering plug-in
 
 See the App Installer manual for your controller model: [Hi6](https://hrbook-hrc.web.app/#/view/doc-hrc-installer/en/README?cont_model=Hi6) or [Hi7](https://hrbook-hrc.web.app/#/view/doc-hrc-installer/en/README?cont_model=Hi7). The steps below use Hi6 as an example.
 
@@ -251,7 +271,7 @@ See the App Installer manual for your controller model: [Hi6](https://hrbook-hrc
 3. Select `Install_Apps`, press `F4: Run`, then press `START` on the installer screen.
 4. Check that the installation log shows `PASS` and `NG=0`. Select `Exit` and reboot the controller.
 
-After installation, see the settings for your version: [3.1 Mastering plug-in settings (V1)](../../v1/settings.md?cont_model=${cont_model}#mastering-v1-plugin-settings) or [4.1 Mastering plug-in settings (V2)](../../v2/02_about_kit/3-com_initialization/README.md?cont_model=${cont_model}#mastering-v2-plugin-settings).
+After installation, see the settings for your version: [3.1 Mastering plug-in settings (V1)](../../v1/settings.md?cont_model=${cont_model}) or [4.1 Mastering plug-in settings (V2)](../../v2/02_about_kit/3-com_initialization/README.md?cont_model=${cont_model}).
 
 [__SOURCE](v1/README.md)
 <h1 id="mastering-v1">3. Mastering V1</h1>
@@ -270,9 +290,17 @@ On the TP, open `Home` > `System` > `4: Application Parameters` > `Mastering`.
 
 If the mastering app does not appear in the application list, reboot only the TP.
 
+**Save the IP address and port**
+
+1. Enter the IP address and port configured in [2.2 Sensor setup and connection](../02_about_kit/2-kit_initialization/README.md?cont_model=${cont_model}), and enter the axis number as shown in [Fig 3.1-2](standby-screen.md?cont_model=${cont_model}).
+2. Press `Shift` + `OK` to save the settings to the controller.
+
+[__SOURCE](v1/standby-screen.md)
+### Mastering standby screen
+
 <figure>
   <img src="../_assets/11_standbymode_eng.PNG" style="height: 300px;" alt="Mastering standby screen">
-  <figcaption id="mastering-v1-standby-figure">Fig 3.1-2. Mastering standby screen</figcaption>
+  <figcaption>Fig 3.1-2. Mastering standby screen</figcaption>
 </figure>
 
 - `IP Address`: Enter the mastering kit IP address.
@@ -281,10 +309,7 @@ If the mastering app does not appear in the application list, reboot only the TP
 - `Mastering Status`: Shows the progress of the operation.
 - `Encoder Offset (Before / After)`: Shows the selected axis's encoder offset in bits before and after mastering.
 
-**Save the IP address and port**
-
-1. Enter the IP address and port configured in [2.2 Sensor setup and connection](../02_about_kit/2-kit_initialization/README.md?cont_model=${cont_model}#mastering-v1-sensor-setup), and enter the axis number as shown in [Fig 3.1-2](settings.md?cont_model=${cont_model}#mastering-v1-standby-figure).
-2. Press `Shift` + `OK` to save the settings to the controller.
+See [3.1 Mastering plug-in settings](settings.md?cont_model=${cont_model}) for how to save the settings.
 
 [__SOURCE](v1/workflow.md)
 <h2 id="mastering-v1-flow">3.2 Mastering workflow</h2>
@@ -293,7 +318,7 @@ If the mastering app does not appear in the application list, reboot only the TP
 2. Align the axis visually for encoder offset correction.
 3. Correct the encoder offset with the plug-in:
    1. Open the mastering plug-in.
-   2. On the [standby screen](settings.md?cont_model=${cont_model}#mastering-v1-plugin-settings), enter the axis number and press `OK`.
+   2. On the [standby screen](standby-screen.md?cont_model=${cont_model}), enter the axis number and press `OK`.
    3. Reopen the mastering plug-in.
    4. Turn the motors on and press `1. Go to the enc offset`.
    5. Mount the sensor.
@@ -314,24 +339,33 @@ If the mastering app does not appear in the application list, reboot only the TP
 
 This section describes the V1 mastering procedure, error codes, and troubleshooting.
 
-- [3.3.1 Operating conditions and procedure](1-mastering_step/README.md?cont_model=${cont_model}#mastering-v1-operation)
-  - [3.3.1.1 Environment](1-mastering_step/README.md?cont_model=${cont_model}#mastering-v1-environment)
-  - [3.3.1.2 Procedure summary](1-mastering_step/README.md?cont_model=${cont_model}#mastering-v1-procedure-summary)
-  - [3.3.1.3 Detailed procedure](1-mastering_step/README.md?cont_model=${cont_model}#mastering-v1-procedure-details)
-  - [3.3.1.4 Status bar log](1-mastering_step/README.md?cont_model=${cont_model}#mastering-v1-status-log)
-  - [3.3.1.5 Results](1-mastering_step/README.md?cont_model=${cont_model}#mastering-v1-results)
-  - [3.3.1.6 Reference](1-mastering_step/README.md?cont_model=${cont_model}#mastering-v1-notes)
+- [3.3.1 Operating conditions and procedure](1-mastering_step/README.md?cont_model=${cont_model})
+  - [3.3.1.1 Environment](1-mastering_step/environment.md?cont_model=${cont_model})
+  - [3.3.1.2 Procedure summary](1-mastering_step/procedure-summary.md?cont_model=${cont_model})
+  - [3.3.1.3 Detailed procedure](1-mastering_step/detailed-procedure.md?cont_model=${cont_model})
+  - [3.3.1.4 Status bar log](1-mastering_step/status-bar-log.md?cont_model=${cont_model})
+  - [3.3.1.5 Results](1-mastering_step/results.md?cont_model=${cont_model})
+  - [3.3.1.6 Reference](1-mastering_step/reference.md?cont_model=${cont_model})
 
-- [3.3.2 Error codes](2-error/README.md?cont_model=${cont_model}#mastering-v1-errors)
-  - [3.3.2.1 Example error screens](2-error/README.md?cont_model=${cont_model}#mastering-v1-error-example)
-  - [3.3.2.2 Error summary](2-error/README.md?cont_model=${cont_model}#mastering-v1-error-details)
+- [3.3.2 Error codes](2-error/README.md?cont_model=${cont_model})
+  - [3.3.2.1 Example error screens](2-error/example-screens.md?cont_model=${cont_model})
+  - [3.3.2.2 Error summary](2-error/error-summary.md?cont_model=${cont_model})
 
 [__SOURCE](03_operation/1-mastering_step/README.md)
 ### 3.3.1 Operating conditions and procedure <span id="mastering-v1-operation"></span>
 
-#### 3.3.1.1 Environment <span id="mastering-v1-environment"></span>
+- [3.3.1.1 Environment](environment.md?cont_model=${cont_model})
+- [3.3.1.2 Procedure summary](procedure-summary.md?cont_model=${cont_model})
+- [3.3.1.3 Detailed procedure](detailed-procedure.md?cont_model=${cont_model})
+- [3.3.1.4 Status bar log](status-bar-log.md?cont_model=${cont_model})
+- [3.3.1.5 Results](results.md?cont_model=${cont_model})
+- [3.3.1.6 Reference](reference.md?cont_model=${cont_model})
+
+[__SOURCE](03_operation/1-mastering_step/environment.md)
+#### 3.3.1.1 Environment
+
 {% hint style="warning" %}
-**Before starting mastering, `the tip of the mastering sensor` must be nearby `V-groove`.  
+**Before starting mastering, `the tip of the mastering sensor` must be nearby `V-groove`.<br>
 Violation of this may result in `damage to the sensor tip` or return an `ERROR_VAL_THRESHOLD` error.**
 {% endhint %}
 - Operates only in manual mode and motor on.
@@ -339,45 +373,49 @@ Violation of this may result in `damage to the sensor tip` or return an `ERROR_V
 
 <br>
 
-#### 3.3.1.2 Procedure summary <span id="mastering-v1-procedure-summary"></span>
-1. Enter `engineer mode`    
-2. Encoder offset correction - by direct teaching  
-3. Encoder offset correction - by using plugin  
-    (1) Enter the mastering plugin.  
-    (2) In [standby mode](../../v1/settings.md?cont_model=${cont_model}#mastering-v1-plugin-settings), enter the joint number > `OK`<br>
-    (3) Re-entry into the mastering plug-in.   
+[__SOURCE](03_operation/1-mastering_step/procedure-summary.md)
+#### 3.3.1.2 Procedure summary
+
+1. Enter `engineer mode`<br>
+2. Encoder offset correction - by direct teaching<br>
+3. Encoder offset correction - by using plugin<br>
+    (1) Enter the mastering plugin.<br>
+    (2) In [standby screen](../../v1/standby-screen.md?cont_model=${cont_model}), enter the joint number > `OK`<br>
+    (3) Re-entry into the mastering plug-in.<br>
     (4) Turn the motors on and click the `1.Go to the enc offset` button.<br>
-    (5) Mount the sensor on the joint.    
-    (6) Make sure the end of the sensor is near the `V-groove`.  
-    (7) Click the `2.Start mastering` button.  
-    (8) Click `OK` when finished.  
-    (9) Please remove the sensor.  
-    (10) If there are additional axes that need to be mastered, proceed again from (1).  
+    (5) Mount the sensor on the joint.<br>
+    (6) Make sure the end of the sensor is near the `V-groove`.<br>
+    (7) Click the `2.Start mastering` button.<br>
+    (8) Click `OK` when finished.<br>
+    (9) Please remove the sensor.<br>
+    (10) If there are additional axes that need to be mastered, proceed again from (1).<br>
 4. After mastering of all axes is completed, move to the updated encoder origin.
-5. Check whether encoder offset is corrected after mastering.  
-    
+5. Check whether encoder offset is corrected after mastering.<br>
+
 <br>
 
-#### 3.3.1.3 Detailed procedure <span id="mastering-v1-procedure-details"></span>
-1. Encoder offset correction - by direct teaching  
-    1-a) Jog robot to align V-groove/scale bar (via TP, Teaching Pendant).  
-    1-b) Reset encoder offsets for individual or all joints at the aligned position.  
-    - Enter the encoder offset setup page  
-    &rightarrow; `TP` > Enter the `Engineer Mode` (R-Button + 314) > `System` > `3: Robot parameter` > `4: Encoder offset`  
-    - Proceed with encoder offset initialization  
-        (1) When resetting individual joint:  
-        → Click `Corrrected encoder` value of the corresponding joint > Click `Reset one` > `Shift + OK` > `OK`   
-        (2) When resetting all joint:  
-        → Click `Reset all` > `Shift + OK` > `OK`  
+[__SOURCE](03_operation/1-mastering_step/detailed-procedure.md)
+#### 3.3.1.3 Detailed procedure
 
-2. Encoder offset correction - by using plugin  
-    (1) After completing the steps in 1, enter the mastering plugin  
-        &rightarrow; `TP` > `system` > `4: Application parameter` > `Mastering`  
-    (2) Enter the joint number in `Joint Number` > Click `Confirm`  
-    (3) Re-enter the mastering plugin to make sure the joint settings are correct.  
-    (4) If it's okay, `motor on` > `enable switch on` > Click `Go to the enc offset`.    
-        &rightarrow; Move to the origin position of the previously set.  
-    (5) Mount the sensor on the joint entered in (2).  
+1. Encoder offset correction - by direct teaching<br>
+    1-a) Jog robot to align V-groove/scale bar (via TP, Teaching Pendant).<br>
+    1-b) Reset encoder offsets for individual or all joints at the aligned position.<br>
+    - Enter the encoder offset setup page<br>
+    &rightarrow; `TP` > Enter the `Engineer Mode` (R-Button + 314) > `System` > `3: Robot parameter` > `4: Encoder offset`<br>
+    - Proceed with encoder offset initialization<br>
+        (1) When resetting individual joint:<br>
+        → Click `Corrrected encoder` value of the corresponding joint > Click `Reset one` > `Shift + OK` > `OK`<br>
+        (2) When resetting all joint:<br>
+        → Click `Reset all` > `Shift + OK` > `OK`<br>
+
+2. Encoder offset correction - by using plugin<br>
+    (1) After completing the steps in 1, enter the mastering plugin<br>
+        &rightarrow; `TP` > `system` > `4: Application parameter` > `Mastering`<br>
+    (2) Enter the joint number in `Joint Number` > Click `Confirm`<br>
+    (3) Re-enter the mastering plugin to make sure the joint settings are correct.<br>
+    (4) If it's okay, `motor on` > `enable switch on` > Click `Go to the enc offset`.<br>
+        &rightarrow; Move to the origin position of the previously set.<br>
+    (5) Mount the sensor on the joint entered in (2).<br>
         <div style="width: 630px;">
           <table style="margin-left: 0; border: none; border-collapse: collapse; width: 630px; table-layout: fixed;">
             <tr>
@@ -395,25 +433,26 @@ Violation of this may result in `damage to the sensor tip` or return an `ERROR_V
             </tr>
           </table>
         </div>
-    (6) Make sure the sensor tip is near the V groove.  
+    (6) Make sure the sensor tip is near the V groove.<br>
         &rightarrow; If it is not located in the V groove, remove the sensor and repeat the visual alignment and offset initialization in step 1.<br>
-    (7) 2. Click the `2. Start Mastering`.    
-    (8) When mastering is complete, click `OK`.  
-    (9) Remove the sensor.  
-    (10) If there are additional joint to mastering, proceed again from (1).  
+    (7) 2. Click the `2. Start Mastering`.<br>
+    (8) When mastering is complete, click `OK`.<br>
+    (9) Remove the sensor.<br>
+    (10) If there are additional joint to mastering, proceed again from (1).<br>
 
 3. After mastering of all axes is completed, move to the updated encoder origin.
-    - `TP` > `system` > `3: Robot parameter` > `4: Encoder offset` > `Moving` > `Shift + OK` > `OK`  
-    - The `Corrected encoder` has already been updated, so its value will not change even if the robot moves to the origin.  
+    - `TP` > `system` > `3: Robot parameter` > `4: Encoder offset` > `Moving` > `Shift + OK` > `OK`<br>
+    - The `Corrected encoder` has already been updated, so its value will not change even if the robot moves to the origin.<br>
 
-4. Check whether encoder offset is corrected after mastering.  
-    - `TP` > `system` > `3: Robot parameter` > `4: Encoder offset`  
-    - Please check whether the encoder offset value updated through mastering is the same as the `Corrected encoder` value.  
-    - Check whether the `Current encoder` value for each axis is `0x400000`.  
+4. Check whether encoder offset is corrected after mastering.<br>
+    - `TP` > `system` > `3: Robot parameter` > `4: Encoder offset`<br>
+    - Please check whether the encoder offset value updated through mastering is the same as the `Corrected encoder` value.<br>
+    - Check whether the `Current encoder` value for each axis is `0x400000`.<br>
 
 <br>
 
-#### 3.3.1.4 Status bar log <span id="mastering-v1-status-log"></span>
+[__SOURCE](03_operation/1-mastering_step/status-bar-log.md)
+#### 3.3.1.4 Status bar log
 
 <div style="width:fit-content;">
 
@@ -432,11 +471,12 @@ Violation of this may result in `damage to the sensor tip` or return an `ERROR_V
 
 <br>
 
-#### 3.3.1.5 Results <span id="mastering-v1-results"></span>
+[__SOURCE](03_operation/1-mastering_step/results.md)
+#### 3.3.1.5 Results
 
 - The encoder offset value is displayed on the `Encoder Offset(Before/After)` by the unit of `bit(hexa)`.
-  - `Left block` : `Pre`-encoder offset value `before mastering`.  
-  - `Right block` : `Post`-encoder offset value `after mastering`.  
+  - `Left block` : `Pre`-encoder offset value `before mastering`.<br>
+  - `Right block` : `Post`-encoder offset value `after mastering`.<br>
     <div style="width: 630px;">
       <table style="margin-left: 0; border: none; border-collapse: collapse; width: 500px; table-layout: fixed;">
         <tr>
@@ -462,17 +502,23 @@ Violation of this may result in `damage to the sensor tip` or return an `ERROR_V
       </table>
     </div>
 
-#### 3.3.1.6 Reference <span id="mastering-v1-notes"></span>
+[__SOURCE](03_operation/1-mastering_step/reference.md)
+#### 3.3.1.6 Reference
+
 - The reason of using `bit` for display encoder offset values.
   - It is intuitive to display angle differences when comparing mastery results, however changes of smaller than 0.01 cannot be assessed.
   - The current mastering process shifts the origin by between -1.5 and 1.5 degrees.
   - It is more accurate to display the encoder value in bit units in order to convey these minute variances.
 
-
 [__SOURCE](03_operation/2-error/README.md)
 ### 3.3.2 Error codes <span id="mastering-v1-errors"></span>
 
-#### 3.3.2.1 Example error screens <span id="mastering-v1-error-example"></span>
+- [3.3.2.1 Example error screens](example-screens.md?cont_model=${cont_model})
+- [3.3.2.2 Error summary](error-summary.md?cont_model=${cont_model})
+
+[__SOURCE](03_operation/2-error/example-screens.md)
+#### 3.3.2.1 Example error screens
+
 - If an error occurs during mastering operation, an error code is output in 'Mastering Progress Status'.
 - ex) `ERROR_TCP_CONNECT`, `ERROR_MOTOR_ON_CHK`
     <div style="width: 630px;">
@@ -502,8 +548,10 @@ Violation of this may result in `damage to the sensor tip` or return an `ERROR_V
 
 <br>
 
-#### 3.3.2.2 Error summary <span id="mastering-v1-error-details"></span>
-This is a list of errors that can occur while performing mastering operations.  
+[__SOURCE](03_operation/2-error/error-summary.md)
+#### 3.3.2.2 Error summary
+
+This is a list of errors that can occur while performing mastering operations.<br>
 
 <div style="width: fit-content;">
 
@@ -547,7 +595,7 @@ After you install the plug-in, open `Home` > `System` > `4: Application paramete
 
 | Field | Description |
 |:---|:---|
-| IP address / Port | Enter the kit IP address and port configured in [2.2 Sensor setup and connection](../../../02_about_kit/2-kit_initialization/README.md?cont_model=${cont_model}#mastering-v1-sensor-setup). |
+| IP address / Port | Enter the kit IP address and port configured in [2.2 Sensor setup and connection](../../../02_about_kit/2-kit_initialization/README.md?cont_model=${cont_model}). |
 | Sensor value | After connection, shows the last sensor reading and communication timing. |
 | Axis number | Shows which axis is selected for mastering. |
 | Progress | Shows standby, movement, or mastering progress and any relevant messages. |
@@ -594,7 +642,7 @@ Closing the mastering screen with `OK` automatically disconnects the sensor.
 [__SOURCE](v2/01_intro/README.md)
 <h2 id="mastering-v2-workflow">4.2 Mastering workflow</h2>
 
-Before you start, follow [1.2.1 System requirements](../../01_intro/2-about_contact_based_mastering/README.md?cont_model=${cont_model}#mastering-v1-system-environment) and [2. Mastering kit setup](../../02_about_kit/README.md?cont_model=${cont_model}#mastering-kit-setup).
+Before you start, follow [1.2.1 System requirements](../../01_intro/2-about_contact_based_mastering/system-requirements.md?cont_model=${cont_model}) and [2. Mastering kit setup](../../02_about_kit/README.md?cont_model=${cont_model}).
 
 {% hint style="warning" %}
 **Perform mastering in manual mode with the motors on. Hold the enabling switch until the operation ends.**
@@ -620,26 +668,31 @@ For a rotary axis, mastering scans from -1.5° to +1.5° relative to the startin
 
 This section covers the procedure for contact sensor-based mastering and what to check if a message or error appears.
 
-- [4.3.1 Operating conditions and procedure](1-mastering_step/README.md?cont_model=${cont_model}#mastering-v2-operation)
-  - [4.3.1.1 Setup](1-mastering_step/README.md?cont_model=${cont_model}#mastering-v2-environment)
-  - [4.3.1.2 Starting mastering and monitoring progress](1-mastering_step/README.md?cont_model=${cont_model}#mastering-v2-status-log)
-  - [4.3.1.3 Verifying completion](1-mastering_step/README.md?cont_model=${cont_model}#mastering-v2-results)
-  - [4.3.1.4 Graph](1-mastering_step/scan.md?cont_model=${cont_model}#mastering-v2-scan-history)
-  - [4.3.1.5 Optional functions](1-mastering_step/options.md?cont_model=${cont_model}#mastering-v2-options)
-    - [Going to the encoder offset](1-mastering_step/options.md?cont_model=${cont_model}#mastering-v2-offset-move)
-    - [Verifying the corrected value manually](1-mastering_step/options.md?cont_model=${cont_model}#mastering-v2-offset-check)
+- [4.3.1 Operating conditions and procedure](1-mastering_step/README.md?cont_model=${cont_model})
+  - [4.3.1.1 Setup](1-mastering_step/setup.md?cont_model=${cont_model})
+  - [4.3.1.2 Starting mastering and monitoring progress](1-mastering_step/starting-and-progress.md?cont_model=${cont_model})
+  - [4.3.1.3 Verifying completion](1-mastering_step/completion.md?cont_model=${cont_model})
+  - [4.3.1.4 Graph](1-mastering_step/scan.md?cont_model=${cont_model})
+  - [4.3.1.5 Optional functions](1-mastering_step/options.md?cont_model=${cont_model})
+    - [Going to the encoder offset](1-mastering_step/encoder-offset-move.md?cont_model=${cont_model})
+    - [Verifying the corrected value manually](1-mastering_step/verify-corrected-value.md?cont_model=${cont_model})
 
-- [4.3.2 Errors and troubleshooting](2-error/README.md?cont_model=${cont_model}#mastering-v2-errors)
-  - [4.3.2.1 Example messages](2-error/README.md?cont_model=${cont_model}#mastering-v2-error-example)
-  - [4.3.2.2 Troubleshooting](2-error/README.md?cont_model=${cont_model}#mastering-v2-error-details)
-  - [4.3.2.3 Sensor anomaly detection and graph inspection](2-error/sensor-anomaly.md?cont_model=${cont_model}#mastering-v2-sensor-anomaly)
+- [4.3.2 Errors and troubleshooting](2-error/README.md?cont_model=${cont_model})
+  - [4.3.2.1 Example messages](2-error/example-messages.md?cont_model=${cont_model})
+  - [4.3.2.2 Troubleshooting](2-error/troubleshooting.md?cont_model=${cont_model})
+  - [4.3.2.3 Sensor anomaly detection and graph inspection](2-error/sensor-anomaly.md?cont_model=${cont_model})
 
 [__SOURCE](v2/03_operation/1-mastering_step/README.md)
 ### 4.3.1 Operating conditions and procedure <span id="mastering-v2-operation"></span>
 
 Once the sensor is connected, master the selected axis.
 
-#### 4.3.1.1 Setup <span id="mastering-v2-environment"></span>
+- [4.3.1.1 Setup](setup.md?cont_model=${cont_model})
+- [4.3.1.2 Starting mastering and monitoring progress](starting-and-progress.md?cont_model=${cont_model})
+- [4.3.1.3 Verifying completion](completion.md?cont_model=${cont_model})
+
+[__SOURCE](v2/03_operation/1-mastering_step/setup.md)
+#### 4.3.1.1 Setup
 
 {% hint style="info" %}
 Visually align the V-groove before mounting the mastering sensor.
@@ -666,11 +719,13 @@ Visually align the V-groove before mounting the mastering sensor.
 **Before realigning the axis, wait until the robot has stopped completely and remove the sensor.**
 {% endhint %}
 
-#### 4.3.1.2 Starting mastering and monitoring progress <span id="mastering-v2-status-log"></span>
+[__SOURCE](v2/03_operation/1-mastering_step/starting-and-progress.md)
+#### 4.3.1.2 Starting mastering and monitoring progress
 
 After aligning the V-groove and checking the sensor position, press `2. Start mastering`.
 
-#### 4.3.1.3 Verifying completion <span id="mastering-v2-results"></span>
+[__SOURCE](v2/03_operation/1-mastering_step/completion.md)
+#### 4.3.1.3 Verifying completion
 
 <figure>
   <img src="../../../_assets/v2/completed.png" alt="Mastering completion screen with the completion message and the Saved and Offset reached indicators outlined in red">
@@ -725,7 +780,11 @@ When you reopen the plug-in, it loads the most recent saved scan for the selecte
 [__SOURCE](v2/03_operation/1-mastering_step/options.md)
 #### 4.3.1.5 Optional functions <span id="mastering-v2-options"></span>
 
-##### Going to the encoder offset <span id="mastering-v2-offset-move"></span>
+- [Going to the encoder offset](encoder-offset-move.md?cont_model=${cont_model})
+- [Verifying the corrected value manually](verify-corrected-value.md?cont_model=${cont_model})
+
+[__SOURCE](v2/03_operation/1-mastering_step/encoder-offset-move.md)
+##### Going to the encoder offset
 
 `1. Go to the enc offset` moves the selected axis to the mechanical zero defined by its current encoder offset. It does not search for the V-groove.
 
@@ -736,14 +795,19 @@ When you reopen the plug-in, it loads the most recent saved scan for the selecte
 
 The progress message shows whether the axis is moving to or has reached the offset position. `Moved` means the selected axis has reached the configured mechanical zero.
 
-##### Verifying the corrected value manually <span id="mastering-v2-offset-check"></span>
+[__SOURCE](v2/03_operation/1-mastering_step/verify-corrected-value.md)
+##### Verifying the corrected value manually
 
 To verify the corrected values after mastering all axes, first enter `Administrator mode` on the TP. Then go to `System` > `3: Robot Parameters` > `4: Encoder Offset` and check that `Corrected Encoder` matches the `Encoder Offset (After)` value on the mastering screen. At the corrected mechanical zero, `Current Encoder` displays `0x400000`.
 
 [__SOURCE](v2/03_operation/2-error/README.md)
 ### 4.3.2 Errors and troubleshooting <span id="mastering-v2-errors"></span>
 
-#### 4.3.2.1 Example messages <span id="mastering-v2-error-example"></span>
+- [4.3.2.1 Example messages](example-messages.md?cont_model=${cont_model})
+- [4.3.2.2 Troubleshooting](troubleshooting.md?cont_model=${cont_model})
+
+[__SOURCE](v2/03_operation/2-error/example-messages.md)
+#### 4.3.2.1 Example messages
 
 V2 shows operator messages in the mastering progress area. If you start with the motors off, the screen asks you to check the motor state. If you start without connecting the sensor, it asks you to check the sensor connection and readings.
 
@@ -759,7 +823,8 @@ V2 shows operator messages in the mastering progress area. If you start with the
 
 `OK` in a message closes only that message. It does not start mastering or close the TP screen.
 
-#### 4.3.2.2 Troubleshooting <span id="mastering-v2-error-details"></span>
+[__SOURCE](v2/03_operation/2-error/troubleshooting.md)
+#### 4.3.2.2 Troubleshooting
 
 | On-screen condition | What to check |
 |:---|:---|
@@ -768,7 +833,7 @@ V2 shows operator messages in the mastering progress area. If you start with the
 | Offset save cannot be verified | Press `Recheck save`. Continue only after `Saved` appears. |
 | Controller status cannot be read | Check communication between the TP and the controller. |
 
-For the legacy error codes, see [3.3.2 Error codes](../../../03_operation/2-error/README.md?cont_model=${cont_model}#mastering-v1-errors). If a sensor anomaly message appears, see [4.3.2.3 Sensor anomaly detection and graph inspection](sensor-anomaly.md?cont_model=${cont_model}#mastering-v2-sensor-anomaly).
+For the legacy error codes, see [3.3.2 Error codes](../../../03_operation/2-error/README.md?cont_model=${cont_model}). If a sensor anomaly message appears, see [4.3.2.3 Sensor anomaly detection and graph inspection](sensor-anomaly.md?cont_model=${cont_model}).
 
 [__SOURCE](v2/03_operation/2-error/sensor-anomaly.md)
 #### 4.3.2.3 Sensor anomaly detection and graph inspection <span id="mastering-v2-sensor-anomaly"></span>
@@ -776,7 +841,7 @@ For the legacy error codes, see [3.3.2 Error codes](../../../03_operation/2-erro
 If any sensor reading falls below `3000` during mastering, the plug-in detects an anomaly, stops the operation, and displays a message. The reading can fall below this threshold if the sensor tip moves off the mastering block.
 
 {% hint style="info" %}
-The `3000` threshold assumes that the sensor has been initialized. Complete [2.2.1 Contact sensor initialization](../../../02_about_kit/2-kit_initialization/README.md?cont_model=${cont_model}#mastering-v1-sensor-initialize) before performing mastering.
+The `3000` threshold assumes that the sensor has been initialized. Complete [2.2.1 Contact sensor initialization](../../../02_about_kit/2-kit_initialization/sensor-initialization.md?cont_model=${cont_model}) before performing mastering.
 {% endhint %}
 
 <figure>
