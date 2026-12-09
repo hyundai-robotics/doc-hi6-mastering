@@ -2,7 +2,7 @@
 
 ##### Going to the encoder offset <span id="mastering-v2-offset-move"></span>
 
-`1. Go to encoder offset` moves the selected axis to the mechanical zero defined by its current encoder offset. It does not search for the V-groove.
+`1. Go to the enc offset` moves the selected axis to the mechanical zero defined by its current encoder offset. It does not search for the V-groove.
 
 <figure>
   <img src="../../../_assets/v2/offset-done.png" alt="Selected axis at the existing encoder offset position">

@@ -528,12 +528,12 @@ This chapter covers the V2 contact sensor-based mastering plug-in: connecting th
 
 Mastering V2 is supported from controller software version `70.06-00`.
 
-V2 screenshots show the Korean interface. The instructions use the corresponding English control labels.
+The V2 screenshots were captured in the English interface of the Hi6 simulator.
 
 [__SOURCE](v2/02_about_kit/3-com_initialization/README.md)
 <h2 id="mastering-v2-plugin-settings">4.1 Mastering plug-in settings</h2>
 
-After you install the plug-in, open `Home` > `System` > `4: Application Parameters` > `Mastering` on the TP. The Mastering menu number depends on which applications are installed.
+After you install the plug-in, open `Home` > `System` > `4: Application parameter` > `Mastering` on the TP. The Mastering menu number depends on which applications are installed.
 
 <figure>
   <img src="../../../_assets/v2/menu.png" alt="Mastering in the Application Parameters menu">
@@ -602,7 +602,7 @@ Before you start, follow [1.2.1 System requirements](../../01_intro/2-about_cont
 
 | Step | Task | What to do |
 | :---: | :--- | :--- |
-| 1 | **Select the axis** | On the teach pendant (TP), open `Home` > `System` > `4: Application Parameters` > `Mastering` and select the axis with `◀` or `▶`. |
+| 1 | **Select the axis** | On the teach pendant (TP), open `Home` > `System` > `4: Application parameter` > `Mastering` and select the axis with `◀` or `▶`. |
 | 2 | **Align the starting position** | Visually align the V-groove with the sensor removed. |
 | 3 | **Mount the sensor** | Once the robot has stopped completely, mount the sensor and check that the tip is near the center of the V-groove. If you need to realign the axis, remove the sensor first while the robot is stationary. |
 | 4 | **Connect the sensor** | Press `Connect` at the top of the screen and check that a sensor reading appears. |
@@ -682,9 +682,9 @@ The screen displays the following progress states.
 | Progress | Meaning |
 |:---|:---|
 | Standby | The screen is open and ready for an operation. |
-| Moving to P1 / P2 | Mastering is in progress and sensor readings are collected in both directions. |
+| `move to P1.` / `move to P2.` | Mastering is in progress and sensor readings are collected in both directions. |
 | Applying the offset and moving | The encoder offset is corrected using the detected V-groove, and the axis moves to the corrected zero position. |
-| Mastering complete | The offset has been saved and the axis has reached the corrected position. |
+| `mastering end.` | The offset has been saved and the axis has reached the corrected position. |
 
 The encoder offset indicators are described below.
 
@@ -713,7 +713,7 @@ During mastering, the screen shows the `Current joint position` and the sensor r
 
 - **Position markers:** The center of the scale is the scan reference position. The vertical dashed line marks progress; after completion, the solid red vertical line marks the detected V-groove.
 
-- **V-groove value:** The difference between the scan reference and the detected position. It is not the current joint position or the encoder offset.
+- **`V-groove midpoint from start`:** The difference between the scan reference and the detected position. It is not the current joint position or the encoder offset.
 
 <figure>
   <img src="../../../_assets/v2/v-groove-completed.png" alt="Completed graph with a red vertical line and the angular value for the detected V-groove">
@@ -727,7 +727,7 @@ When you reopen the plug-in, it loads the most recent saved scan for the selecte
 
 ##### Going to the encoder offset <span id="mastering-v2-offset-move"></span>
 
-`1. Go to encoder offset` moves the selected axis to the mechanical zero defined by its current encoder offset. It does not search for the V-groove.
+`1. Go to the enc offset` moves the selected axis to the mechanical zero defined by its current encoder offset. It does not search for the V-groove.
 
 <figure>
   <img src="../../../_assets/v2/offset-done.png" alt="Selected axis at the existing encoder offset position">

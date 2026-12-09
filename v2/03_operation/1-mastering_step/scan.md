@@ -11,7 +11,7 @@ During mastering, the screen shows the `Current joint position` and the sensor r
 
 - **Position markers:** The center of the scale is the scan reference position. The vertical dashed line marks progress; after completion, the solid red vertical line marks the detected V-groove.
 
-- **V-groove value:** The difference between the scan reference and the detected position. It is not the current joint position or the encoder offset.
+- **`V-groove midpoint from start`:** The difference between the scan reference and the detected position. It is not the current joint position or the encoder offset.
 
 <figure>
   <img src="../../../_assets/v2/v-groove-completed.png" alt="Completed graph with a red vertical line and the angular value for the detected V-groove">

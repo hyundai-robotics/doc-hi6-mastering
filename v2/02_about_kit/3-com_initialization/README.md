@@ -1,6 +1,6 @@
 <h2 id="mastering-v2-plugin-settings">4.1 Mastering plug-in settings</h2>
 
-After you install the plug-in, open `Home` > `System` > `4: Application Parameters` > `Mastering` on the TP. The Mastering menu number depends on which applications are installed.
+After you install the plug-in, open `Home` > `System` > `4: Application parameter` > `Mastering` on the TP. The Mastering menu number depends on which applications are installed.
 
 <figure>
   <img src="../../../_assets/v2/menu.png" alt="Mastering in the Application Parameters menu">

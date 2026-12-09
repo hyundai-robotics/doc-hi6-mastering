@@ -4,4 +4,4 @@ This chapter covers the V2 contact sensor-based mastering plug-in: connecting th
 
 Mastering V2 is supported from controller software version `70.06-00`.
 
-V2 screenshots show the Korean interface. The instructions use the corresponding English control labels.
+The V2 screenshots were captured in the English interface of the Hi6 simulator.

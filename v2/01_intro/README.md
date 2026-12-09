@@ -8,7 +8,7 @@ Before you start, follow [1.2.1 System requirements](../../01_intro/2-about_cont
 
 | Step | Task | What to do |
 | :---: | :--- | :--- |
-| 1 | **Select the axis** | On the teach pendant (TP), open `Home` > `System` > `4: Application Parameters` > `Mastering` and select the axis with `◀` or `▶`. |
+| 1 | **Select the axis** | On the teach pendant (TP), open `Home` > `System` > `4: Application parameter` > `Mastering` and select the axis with `◀` or `▶`. |
 | 2 | **Align the starting position** | Visually align the V-groove with the sensor removed. |
 | 3 | **Mount the sensor** | Once the robot has stopped completely, mount the sensor and check that the tip is near the center of the V-groove. If you need to realign the axis, remove the sensor first while the robot is stationary. |
 | 4 | **Connect the sensor** | Press `Connect` at the top of the screen and check that a sensor reading appears. |

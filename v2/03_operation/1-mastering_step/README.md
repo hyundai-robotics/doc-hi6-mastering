@@ -45,9 +45,9 @@ The screen displays the following progress states.
 | Progress | Meaning |
 |:---|:---|
 | Standby | The screen is open and ready for an operation. |
-| Moving to P1 / P2 | Mastering is in progress and sensor readings are collected in both directions. |
+| `move to P1.` / `move to P2.` | Mastering is in progress and sensor readings are collected in both directions. |
 | Applying the offset and moving | The encoder offset is corrected using the detected V-groove, and the axis moves to the corrected zero position. |
-| Mastering complete | The offset has been saved and the axis has reached the corrected position. |
+| `mastering end.` | The offset has been saved and the axis has reached the corrected position. |
 
 The encoder offset indicators are described below.
 
