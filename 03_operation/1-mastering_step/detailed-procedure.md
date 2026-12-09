@@ -1,20 +1,18 @@
 #### 3.3.1.3 Detailed procedure
 
-1. Encoder offset correction - by direct teaching<br>
-    1-a) Jog robot to align V-groove/scale bar (via TP, Teaching Pendant).<br>
-    1-b) Reset encoder offsets for individual or all joints at the aligned position.<br>
-    - Enter the encoder offset setup page<br>
-    &rightarrow; `TP` > Enter the `Engineer Mode` (R-Button + 314) > `System` > `3: Robot parameter` > `4: Encoder offset`<br>
-    - Proceed with encoder offset initialization<br>
+1. Visually align the axes and correct the encoder offsets.<br>
+    - Enter `Engineer mode` on the TP (`R` + `314`). Open `System` > `3: Robot parameter` > `4: Encoder offset` and select `Moving`.<br>
+    - Check the alignment marks on all axes. If they are noticeably out of alignment, jog the affected axes until the marks align before resetting their encoder offsets.<br>
+    - Initialize the encoder offsets on the same screen:<br>
         (1) When resetting individual joint:<br>
-        → Click `Corrrected encoder` value of the corresponding joint > Click `Reset one` > `Shift + OK` > `OK`<br>
+        → Select the corresponding joint’s `Corrected encoder` value > `Reset one` > `Shift + OK` > `OK`<br>
         (2) When resetting all joint:<br>
         → Click `Reset all` > `Shift + OK` > `OK`<br>
 
 2. Encoder offset correction - by using plugin<br>
     (1) After completing the steps in 1, enter the mastering plugin<br>
         &rightarrow; `TP` > `system` > `4: Application parameter` > `Mastering`<br>
-    (2) Enter the joint number in `Joint Number` > Click `Confirm`<br>
+    (2) Enter the joint number in `Joint Number` and press `OK`.<br>
     (3) Re-enter the mastering plugin to make sure the joint settings are correct.<br>
     (4) If it's okay, `motor on` > `enable switch on` > Click `Go to the enc offset`.<br>
         &rightarrow; Move to the origin position of the previously set.<br>
@@ -36,9 +34,9 @@
             </tr>
           </table>
         </div>
-    (6) Make sure the sensor tip is near the V groove.<br>
-        &rightarrow; If it is not located in the V groove, remove the sensor and repeat the visual alignment and offset initialization in step 1.<br>
-    (7) 2. Click the `2. Start Mastering`.<br>
+    (6) Check that the sensor tip is near the V-groove.<br>
+        &rightarrow; If the tip is not near the V-groove, remove the sensor and repeat the visual alignment and offset initialization in step 1.<br>
+    (7) Press `2. Start mastering`.<br>
     (8) When mastering is complete, click `OK`.<br>
     (9) Remove the sensor.<br>
     (10) If there are additional joint to mastering, proceed again from (1).<br>

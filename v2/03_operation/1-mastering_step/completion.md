@@ -1,7 +1,7 @@
 #### 4.3.1.3 Verifying completion
 
 <figure>
-  <img src="../../../_assets/v2/completed.png" alt="Mastering completion screen with the completion message and the Saved and Offset reached indicators outlined in red">
+  <img src="../../../_assets/v2/completed-en.png" alt="Mastering completion screen with the completion message and the Saved and Offset reached indicators outlined in red">
   <figcaption id="mastering-v2-completed-figure">Fig 4.3.1-2. Mastering complete</figcaption>
 </figure>
 

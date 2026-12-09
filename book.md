@@ -328,11 +328,11 @@ See [3.1 Mastering plug-in settings](settings.md?cont_model=${cont_model}) for h
    9. Remove the sensor.
    10. To master another axis, repeat from substep 1.
 4. After mastering all axes, move to the updated corrected encoder zero:
-   - Open `System` > `3: Robot Parameters` > `4: Encoder Offset` > `Robot Move`.
+   - Open `System` > `3: Robot parameter` > `4: Encoder offset` > `Moving`.
    - Press `Shift` + `OK`, then `OK`.
 5. Verify the corrected encoder offset:
-   - Check that `Corrected Encoder` matches `Encoder Offset (After)`.
-   - Check that `Current Encoder` is `0x400000`.
+   - Check that `Corrected encoder` matches `Encoder Offset (After)`.
+   - Check that `Current encoder` is `0x400000`.
 
 [__SOURCE](03_operation/README.md)
 <h2 id="mastering-v1-operations">3.3 Performing mastering</h2>
@@ -365,11 +365,11 @@ This section describes the V1 mastering procedure, error codes, and troubleshoot
 #### 3.3.1.1 Environment
 
 {% hint style="warning" %}
-**Before starting mastering, `the tip of the mastering sensor` must be nearby `V-groove`.<br>
-Violation of this may result in `damage to the sensor tip` or return an `ERROR_VAL_THRESHOLD` error.**
+**Before mastering, visually align the `V-groove` on the target axis and initialize its `encoder offset`. Skipping this step can damage the sensor tip or cause an `ERROR_VAL_THRESHOLD` error.**
 {% endhint %}
-- Operates only in manual mode and motor on.
-- Please holding the enable switch until the operation ends.
+- Perform mastering in manual mode with the motors on.
+- Hold the enabling switch until the operation ends.
+- Use `Engineer mode` (`R` + `314`) to check or correct encoder offsets.
 
 <br>
 
@@ -380,12 +380,12 @@ Violation of this may result in `damage to the sensor tip` or return an `ERROR_V
 2. Encoder offset correction - by direct teaching<br>
 3. Encoder offset correction - by using plugin<br>
     (1) Enter the mastering plugin.<br>
-    (2) In [standby screen](../../v1/standby-screen.md?cont_model=${cont_model}), enter the joint number > `OK`<br>
+    (2) On the [standby screen](../../v1/standby-screen.md?cont_model=${cont_model}), enter the joint number > `OK`<br>
     (3) Re-entry into the mastering plug-in.<br>
-    (4) Turn the motors on and click the `1.Go to the enc offset` button.<br>
+    (4) Turn the motors on and click the `1. Go to the enc offset` button.<br>
     (5) Mount the sensor on the joint.<br>
     (6) Make sure the end of the sensor is near the `V-groove`.<br>
-    (7) Click the `2.Start mastering` button.<br>
+    (7) Click the `2. Start mastering` button.<br>
     (8) Click `OK` when finished.<br>
     (9) Please remove the sensor.<br>
     (10) If there are additional axes that need to be mastered, proceed again from (1).<br>
@@ -397,21 +397,19 @@ Violation of this may result in `damage to the sensor tip` or return an `ERROR_V
 [__SOURCE](03_operation/1-mastering_step/detailed-procedure.md)
 #### 3.3.1.3 Detailed procedure
 
-1. Encoder offset correction - by direct teaching<br>
-    1-a) Jog robot to align V-groove/scale bar (via TP, Teaching Pendant).<br>
-    1-b) Reset encoder offsets for individual or all joints at the aligned position.<br>
-    - Enter the encoder offset setup page<br>
-    &rightarrow; `TP` > Enter the `Engineer Mode` (R-Button + 314) > `System` > `3: Robot parameter` > `4: Encoder offset`<br>
-    - Proceed with encoder offset initialization<br>
+1. Visually align the axes and correct the encoder offsets.<br>
+    - Enter `Engineer mode` on the TP (`R` + `314`). Open `System` > `3: Robot parameter` > `4: Encoder offset` and select `Moving`.<br>
+    - Check the alignment marks on all axes. If they are noticeably out of alignment, jog the affected axes until the marks align before resetting their encoder offsets.<br>
+    - Initialize the encoder offsets on the same screen:<br>
         (1) When resetting individual joint:<br>
-        → Click `Corrrected encoder` value of the corresponding joint > Click `Reset one` > `Shift + OK` > `OK`<br>
+        → Select the corresponding joint’s `Corrected encoder` value > `Reset one` > `Shift + OK` > `OK`<br>
         (2) When resetting all joint:<br>
         → Click `Reset all` > `Shift + OK` > `OK`<br>
 
 2. Encoder offset correction - by using plugin<br>
     (1) After completing the steps in 1, enter the mastering plugin<br>
         &rightarrow; `TP` > `system` > `4: Application parameter` > `Mastering`<br>
-    (2) Enter the joint number in `Joint Number` > Click `Confirm`<br>
+    (2) Enter the joint number in `Joint Number` and press `OK`.<br>
     (3) Re-enter the mastering plugin to make sure the joint settings are correct.<br>
     (4) If it's okay, `motor on` > `enable switch on` > Click `Go to the enc offset`.<br>
         &rightarrow; Move to the origin position of the previously set.<br>
@@ -433,9 +431,9 @@ Violation of this may result in `damage to the sensor tip` or return an `ERROR_V
             </tr>
           </table>
         </div>
-    (6) Make sure the sensor tip is near the V groove.<br>
-        &rightarrow; If it is not located in the V groove, remove the sensor and repeat the visual alignment and offset initialization in step 1.<br>
-    (7) 2. Click the `2. Start Mastering`.<br>
+    (6) Check that the sensor tip is near the V-groove.<br>
+        &rightarrow; If the tip is not near the V-groove, remove the sensor and repeat the visual alignment and offset initialization in step 1.<br>
+    (7) Press `2. Start mastering`.<br>
     (8) When mastering is complete, click `OK`.<br>
     (9) Remove the sensor.<br>
     (10) If there are additional joint to mastering, proceed again from (1).<br>
@@ -728,7 +726,7 @@ After aligning the V-groove and checking the sensor position, press `2. Start ma
 #### 4.3.1.3 Verifying completion
 
 <figure>
-  <img src="../../../_assets/v2/completed.png" alt="Mastering completion screen with the completion message and the Saved and Offset reached indicators outlined in red">
+  <img src="../../../_assets/v2/completed-en.png" alt="Mastering completion screen with the completion message and the Saved and Offset reached indicators outlined in red">
   <figcaption id="mastering-v2-completed-figure">Fig 4.3.1-2. Mastering complete</figcaption>
 </figure>
 
@@ -771,7 +769,7 @@ During mastering, the screen shows the `Current joint position` and the sensor r
 - **`V-groove midpoint from start`:** The difference between the scan reference and the detected position. It is not the current joint position or the encoder offset.
 
 <figure>
-  <img src="../../../_assets/v2/v-groove-completed.png" alt="Completed graph with a red vertical line and the angular value for the detected V-groove">
+  <img src="../../../_assets/v2/v-groove-completed-en.png" alt="Completed graph with a red vertical line and the angular value for the detected V-groove">
   <figcaption>Fig 4.3.1-4. V-groove detected</figcaption>
 </figure>
 
@@ -789,7 +787,7 @@ When you reopen the plug-in, it loads the most recent saved scan for the selecte
 `1. Go to the enc offset` moves the selected axis to the mechanical zero defined by its current encoder offset. It does not search for the V-groove.
 
 <figure>
-  <img src="../../../_assets/v2/offset-done.png" alt="Selected axis at the existing encoder offset position">
+  <img src="../../../_assets/v2/offset-done-en.png" alt="Selected axis at the existing encoder offset position">
   <figcaption>Fig 4.3.1-5. Encoder offset position reached</figcaption>
 </figure>
 
@@ -798,7 +796,7 @@ The progress message shows whether the axis is moving to or has reached the offs
 [__SOURCE](v2/03_operation/1-mastering_step/verify-corrected-value.md)
 ##### Verifying the corrected value manually
 
-To verify the corrected values after mastering all axes, first enter `Administrator mode` on the TP. Then go to `System` > `3: Robot Parameters` > `4: Encoder Offset` and check that `Corrected Encoder` matches the `Encoder Offset (After)` value on the mastering screen. At the corrected mechanical zero, `Current Encoder` displays `0x400000`.
+To verify the corrected values after mastering all axes, first enter `Administrator mode` on the TP. Then go to `System` > `3: Robot parameter` > `4: Encoder offset` and check that `Corrected encoder` matches the `Encoder Offset (After)` value on the mastering screen. At the corrected mechanical zero, `Current encoder` displays `0x400000`.
 
 [__SOURCE](v2/03_operation/2-error/README.md)
 ### 4.3.2 Errors and troubleshooting <span id="mastering-v2-errors"></span>

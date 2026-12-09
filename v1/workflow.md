@@ -14,8 +14,8 @@
    9. Remove the sensor.
    10. To master another axis, repeat from substep 1.
 4. After mastering all axes, move to the updated corrected encoder zero:
-   - Open `System` > `3: Robot Parameters` > `4: Encoder Offset` > `Robot Move`.
+   - Open `System` > `3: Robot parameter` > `4: Encoder offset` > `Moving`.
    - Press `Shift` + `OK`, then `OK`.
 5. Verify the corrected encoder offset:
-   - Check that `Corrected Encoder` matches `Encoder Offset (After)`.
-   - Check that `Current Encoder` is `0x400000`.
+   - Check that `Corrected encoder` matches `Encoder Offset (After)`.
+   - Check that `Current encoder` is `0x400000`.

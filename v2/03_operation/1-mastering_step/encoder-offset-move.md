@@ -3,7 +3,7 @@
 `1. Go to the enc offset` moves the selected axis to the mechanical zero defined by its current encoder offset. It does not search for the V-groove.
 
 <figure>
-  <img src="../../../_assets/v2/offset-done.png" alt="Selected axis at the existing encoder offset position">
+  <img src="../../../_assets/v2/offset-done-en.png" alt="Selected axis at the existing encoder offset position">
   <figcaption>Fig 4.3.1-5. Encoder offset position reached</figcaption>
 </figure>
 

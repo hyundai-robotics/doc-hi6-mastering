@@ -14,7 +14,7 @@ During mastering, the screen shows the `Current joint position` and the sensor r
 - **`V-groove midpoint from start`:** The difference between the scan reference and the detected position. It is not the current joint position or the encoder offset.
 
 <figure>
-  <img src="../../../_assets/v2/v-groove-completed.png" alt="Completed graph with a red vertical line and the angular value for the detected V-groove">
+  <img src="../../../_assets/v2/v-groove-completed-en.png" alt="Completed graph with a red vertical line and the angular value for the detected V-groove">
   <figcaption>Fig 4.3.1-4. V-groove detected</figcaption>
 </figure>
 
